@@ -1,3 +1,5 @@
+> **This is a copy of [py-candlestick-chart](https://github.com/BoboTiG/py-candlestick-chart) by Mickaël Schoentgen.** Go there for updates, questions and issues.
+
 # Python Candlesticks Chart
 
 > [!TIP]
